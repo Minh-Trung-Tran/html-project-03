@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Common */
+.main-content {
+  width: 1170px;
+  max-width: calc(100% - 48px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-block;
+  min-width: 108px;
+  padding: 0 16px;
+  line-height: 50px;
+  color: #494949;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Header */
+.header .body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 0 8px 0;
+}
+
+
+.header .nav ul {
+  display: flex;
+}
+
+.nav a {
+  padding: 8px 19.5px;
+  color: #2f3a3b;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+.nav a:hover,
+.nav li.active a {
+  color: #2f3a3b;
+  text-shadow: 1px 0 0 currentColor;
+}
+
+.header .sign-up-btn {
+  color: #1ebfc1;
+  border-radius: 6px;
+  border: 1px solid #1ebfc1;
+}
+
+.header .sign-up-btn:hover {
+  background-color: #1ebfc1;
+  color: #ffffff;
+}
+
+.header .sign-in-btn {
+  color: #494949;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
